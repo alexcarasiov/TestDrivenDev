@@ -32,7 +32,7 @@ class MainTest {
     void shouldReturnFirstCharacterForValidString() {
         assertEquals('H',Main.getFirstCharacter("Hello"));
         assertEquals('W',Main.getFirstCharacter("World"));
-        assertEquals('X',Main.getFirstCharacter("this is"));
+        assertEquals('t',Main.getFirstCharacter("this is"));
         assertEquals('J',Main.getFirstCharacter("Java"));
         assertEquals('D',Main.getFirstCharacter("Developer"));
     }
